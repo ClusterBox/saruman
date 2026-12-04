@@ -82,7 +82,7 @@ func TestAllFeatures_HasNoMeteredKey(t *testing.T) {
 			t.Fatal("monthly_active_contacts is metered, not a feature key")
 		}
 	}
-	if len(AllFeatures) != 26 {
-		t.Fatalf("want 26 feature keys mirroring PlanFeatures, got %d", len(AllFeatures))
+	if len(AllFeatures) != 27 {
+		t.Fatalf("want 27 feature keys mirroring PlanFeatures, got %d", len(AllFeatures))
 	}
 }

@@ -22,6 +22,7 @@ const (
 	FeatureDeliveriesRiderLinks     = "deliveries_rider_links"
 	FeatureCustomer360              = "customer_360"
 	FeatureAutomatedStatusTemplates = "automated_status_templates"
+	FeatureAutomations              = "automations"
 	FeatureDashboardReports         = "dashboard_reports"
 	FeatureAnalyticsByChannel       = "analytics_by_channel"
 	FeatureMultiUserRoles           = "multi_user_roles"
@@ -52,6 +53,7 @@ var AllFeatures = []string{
 	FeatureDeliveriesRiderLinks,
 	FeatureCustomer360,
 	FeatureAutomatedStatusTemplates,
+	FeatureAutomations,
 	FeatureDashboardReports,
 	FeatureAnalyticsByChannel,
 	FeatureMultiUserRoles,
